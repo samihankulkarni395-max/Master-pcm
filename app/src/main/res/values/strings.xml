@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PCM Master</string>
+    <string name="cd_search">Global search</string>
+    <string name="cd_bookmarks">Bookmarks</string>
+    <string name="cd_settings">Settings</string>
+    <string name="cd_ai_solver">AI Doubt Solver</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_listen">Listen to explanation</string>
+    <string name="cd_bookmark_toggle">Toggle bookmark</string>
+    <string name="cd_share">Share formula sheet</string>
+    <string name="cd_physics_art">Physics wave, orbital, and force illustration</string>
+    <string name="cd_chemistry_art">Chemistry molecular structure and flask illustration</string>
+    <string name="cd_maths_art">Mathematics conic sections and geometry illustration</string>
+</resources>

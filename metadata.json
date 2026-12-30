@@ -1,0 +1,6 @@
+{
+  "name": "PCM Master",
+  "description": "Class 11 Physics, Chemistry & Mathematics learning app for JEE Main, JEE Advanced & MHT-CET with formulas, derivations, simulations, practice & AI doubt solver.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
